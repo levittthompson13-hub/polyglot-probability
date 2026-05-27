@@ -1,0 +1,28 @@
+{
+  "start": {
+    "text": "You stand before a heavily secured digital vault inside a corporate server building.",
+    "choices": [
+      { "text": "Attempt to slice the terminal directly (35% success chance)", "chance": 0.35, "success": "vault_room", "fail": "security_jail" },
+      { "text": "Bribe the floor guard with credits (75% success chance)", "chance": 0.75, "success": "vault_room", "fail": "security_jail" }
+    ]
+  },
+  "vault_room": {
+    "text": "Success! You stand inside the main vault core. A massive glowing hard drive sits in front of you.",
+    "choices": [
+      { "text": "Extract the data silently (50% success chance)", "chance": 0.50, "success": "clean_escape", "fail": "alarm_triggered" },
+      { "text": "Rip the drive out by force (90% success chance)", "chance": 0.90, "success": "alarm_triggered", "fail": "security_jail" }
+    ]
+  },
+  "security_jail": {
+    "text": "The calculation did not favor you. Security locks down the room and throws you into detention. Game over.",
+    "choices": []
+  },
+  "alarm_triggered": {
+    "text": "You grabbed the data, but sirens are blaring! You barely escaped with your life as the facility locked down.",
+    "choices": []
+  },
+  "clean_escape": {
+    "text": "Perfect execution. You ghosted through the systems, copied the assets, and walked out the front door undetected. Ultimate Victory!",
+    "choices": []
+  }
+}
